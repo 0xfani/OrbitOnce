@@ -1,0 +1,71 @@
+{
+  "network": "Test SDF Network ; September 2015",
+  "contract": "CDCAPWV7OGR5JWRCWV6FEASTUPXRVVWTCTHFUKNMR7VEB6S3PBDCBBDJ",
+  "date": "2026-12-19T03:10:42.211Z",
+  "source": "npm run race:testnet",
+  "merchant": "GBRF7JURDY5BSIM4NJZVCGHJFV4QEXJXHZYKQPTENSZPCOSNO4QCPTGZ",
+  "a": "GALJJSCIJ55XHJR52FG6TIV5BYBCGJEEI63QP4O3C5AD42LGTL4PY7ZX",
+  "b": "GDDCWV3LGXNZR5HTWB2JVUAKIPD3O6MVOJWQTCCD4ZKTABKXNYN5Q732",
+  "id": "INV-001",
+  "amount": "1000000000",
+  "issued": {
+    "source": "GBRF7JURDY5BSIM4NJZVCGHJFV4QEXJXHZYKQPTENSZPCOSNO4QCPTGZ",
+    "hash": "ba7791fbe2f4a873a8adb3e4fb65db0d0d05aa48c8e3d73b3240b6ed22e137dd",
+    "status": "SUCCESS",
+    "ledger": 6325236,
+    "events": []
+  },
+  "initial": {
+    "amount": "1000000000",
+    "merchant": "GBRF7JURDY5BSIM4NJZVCGHJFV4QEXJXHZYKQPTENSZPCOSNO4QCPTGZ",
+    "paid_at": null,
+    "paid_by": null
+  },
+  "results": [
+    {
+      "source": "GALJJSCIJ55XHJR52FG6TIV5BYBCGJEEI63QP4O3C5AD42LGTL4PY7ZX",
+      "hash": "ed6f98bc59edecdf1e1b88b70532a319c1dcdd7b7295707d3289fcc2e0fa8b1d",
+      "status": "SUCCESS",
+      "ledger": 6325237,
+      "events": []
+    },
+    {
+      "source": "GDDCWV3LGXNZR5HTWB2JVUAKIPD3O6MVOJWQTCCD4ZKTABKXNYN5Q732",
+      "hash": "c50a41a929c935ebd22d79d2b7c8ae5e2a32e16c67dbf05e762c9baaa0250fde",
+      "status": "FAILED",
+      "ledger": 6325237,
+      "events": [
+        {
+          "contractId": "CDCAPWV7OGR5JWRCWV6FEASTUPXRVVWTCTHFUKNMR7VEB6S3PBDCBBDJ",
+          "type": "diagnostic",
+          "topics": [
+            "error",
+            {
+              "type": "contract",
+              "code": 5
+            }
+          ],
+          "data": "escalating Ok(ScErrorType::Contract) frame-exit to Err",
+          "inSuccessfulContractCall": false
+        }
+      ]
+    }
+  ],
+  "paid": {
+    "amount": "1000000000",
+    "merchant": "GBRF7JURDY5BSIM4NJZVCGHJFV4QEXJXHZYKQPTENSZPCOSNO4QCPTGZ",
+    "paid_at": "1797649840",
+    "paid_by": "GALJJSCIJ55XHJR52FG6TIV5BYBCGJEEI63QP4O3C5AD42LGTL4PY7ZX"
+  },
+  "final": {
+    "amount": "1000000000",
+    "merchant": "GBRF7JURDY5BSIM4NJZVCGHJFV4QEXJXHZYKQPTENSZPCOSNO4QCPTGZ",
+    "paid_at": "1797649840",
+    "paid_by": "GALJJSCIJ55XHJR52FG6TIV5BYBCGJEEI63QP4O3C5AD42LGTL4PY7ZX"
+  },
+  "before": "99999817921",
+  "after": "100999817921",
+  "checked": "100999817921",
+  "delta": "1000000000",
+  "change": "0"
+}

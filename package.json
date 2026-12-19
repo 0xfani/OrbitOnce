@@ -1,0 +1,39 @@
+{
+  "name": "orbitonce",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/archivo": "5.3.1",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "@stellar/stellar-sdk": "17.5.0",
+    "buffer": "6.0.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "playwright": "1.66.0",
+    "prettier": "3.10.3",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3",
+    "vite": "7.3.8",
+    "vite-plugin-singlefile": "2.3.4"
+  },
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "tsx --test tests/*.test.ts",
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "deploy:testnet": "tsx scripts/deploy.ts",
+    "race:testnet": "tsx scripts/live.ts race",
+    "smoke:testnet": "tsx scripts/live.ts smoke",
+    "verify:testnet": "tsx scripts/live.ts verify",
+    "check:records": "tsx scripts/check-records.ts",
+    "test:layout": "node scripts/layout.cjs",
+    "browser:testnet": "node scripts/browser.cjs",
+    "extend:testnet": "tsx scripts/extend.ts"
+  }
+}

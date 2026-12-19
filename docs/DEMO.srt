@@ -1,0 +1,51 @@
+1
+00:00:00,000 --> 00:00:07,000
+Two admins can sign different transfers for one freelancer invoice.
+
+2
+00:00:07,000 --> 00:00:15,000
+One reviewer controls three temporary accounts. No wallet required.
+
+3
+00:00:15,000 --> 00:00:21,000
+Friendbot funds the three roles with test XLM.
+
+4
+00:00:21,000 --> 00:00:28,000
+The freelancer fixes the recipient, invoice ID and amount.
+
+5
+00:00:28,000 --> 00:00:35,000
+A teammate can check this unpaid invoice with a read-only link.
+
+6
+00:00:35,000 --> 00:00:41,000
+A signs locally. The payment is pending until the ledger confirms it.
+
+7
+00:00:41,000 --> 00:00:48,000
+Soroban transferred 100 XLM and recorded A as the payer.
+
+8
+00:00:48,000 --> 00:00:55,000
+B gets AlreadyPaid in simulation. No second transaction was sent.
+
+9
+00:00:55,000 --> 00:01:02,000
+A fresh read confirms the same payer and no further balance change.
+
+10
+00:01:02,000 --> 00:01:10,000
+Two hashes: creation and payment. The simulation has no hash.
+
+11
+00:01:10,000 --> 00:01:18,000
+Separate race: two signed payments reached ledger 6311636. B won.
+
+12
+00:01:18,000 --> 00:01:25,000
+The read-only receipt confirms B. A failed with contract error 5.
+
+13
+00:01:25,000 --> 00:01:30,000
+At most one settlement per contract, merchant and invoice ID.

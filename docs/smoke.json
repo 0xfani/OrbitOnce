@@ -1,0 +1,54 @@
+{
+  "network": "Test SDF Network ; September 2015",
+  "contract": "CDCAPWV7OGR5JWRCWV6FEASTUPXRVVWTCTHFUKNMR7VEB6S3PBDCBBDJ",
+  "date": "2026-12-17T01:30:25.098Z",
+  "source": "npm run smoke:testnet",
+  "merchant": "GCJV3T7VWQJRRY5O3NQ2FMGKVAQWPZVC5N2EELUOFTX5CCW6G25GPF7H",
+  "a": "GCWALIGTMMS43WY7ZEO44THHIIBD2CPXY7QQO43UW7CC6FUA5ZOLMDRB",
+  "b": "GC7MXD7HXWN6AT7URSPVPTZ3JHR3VZDS2QUUXOTZJYZZ6EO2DOI6NNLH",
+  "id": "INV-001",
+  "amount": "1000000000",
+  "issued": {
+    "source": "GCJV3T7VWQJRRY5O3NQ2FMGKVAQWPZVC5N2EELUOFTX5CCW6G25GPF7H",
+    "hash": "73cc23362ec312160c65cfe8e8d17e54ce845c7235e75247b21e54746c588b3a",
+    "status": "SUCCESS",
+    "ledger": 6289472,
+    "events": []
+  },
+  "initial": {
+    "amount": "1000000000",
+    "merchant": "GCJV3T7VWQJRRY5O3NQ2FMGKVAQWPZVC5N2EELUOFTX5CCW6G25GPF7H",
+    "paid_at": null,
+    "paid_by": null
+  },
+  "results": [
+    {
+      "source": "GCWALIGTMMS43WY7ZEO44THHIIBD2CPXY7QQO43UW7CC6FUA5ZOLMDRB",
+      "hash": "07dc159dff96b917c0ca101eb0aade5054dd0de7f07b8a93e29705504ee4fdda",
+      "status": "SUCCESS",
+      "ledger": 6289473,
+      "events": []
+    }
+  ],
+  "paid": {
+    "amount": "1000000000",
+    "merchant": "GCJV3T7VWQJRRY5O3NQ2FMGKVAQWPZVC5N2EELUOFTX5CCW6G25GPF7H",
+    "paid_at": "1797471019",
+    "paid_by": "GCWALIGTMMS43WY7ZEO44THHIIBD2CPXY7QQO43UW7CC6FUA5ZOLMDRB"
+  },
+  "simulation": {
+    "blocked": true,
+    "detail": "HostError: Error(Contract, #5)"
+  },
+  "final": {
+    "amount": "1000000000",
+    "merchant": "GCJV3T7VWQJRRY5O3NQ2FMGKVAQWPZVC5N2EELUOFTX5CCW6G25GPF7H",
+    "paid_at": "1797471019",
+    "paid_by": "GCWALIGTMMS43WY7ZEO44THHIIBD2CPXY7QQO43UW7CC6FUA5ZOLMDRB"
+  },
+  "before": "99999863592",
+  "after": "100999863592",
+  "checked": "100999863592",
+  "delta": "1000000000",
+  "change": "0"
+}
